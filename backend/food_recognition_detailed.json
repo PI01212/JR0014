@@ -1,0 +1,55 @@
+{
+  "test_images": [
+    {
+      "filename": "白切鸡.png",
+      "image_path": "food_images/b53aa769-65be-4a50-9b42-85767ee5fbbf.png",
+      "image_url": "/media/food_images/b53aa769-65be-4a50-9b42-85767ee5fbbf.png"
+    },
+    {
+      "filename": "白灼虾.png",
+      "image_path": "food_images/f4b5b829-ed44-4f9a-8697-04de1e987152.png",
+      "image_url": "/media/food_images/f4b5b829-ed44-4f9a-8697-04de1e987152.png"
+    },
+    {
+      "filename": "米饭.png",
+      "image_path": "food_images/eef59d2d-613b-470e-a1e4-953d8a6658a6.png",
+      "image_url": "/media/food_images/eef59d2d-613b-470e-a1e4-953d8a6658a6.png"
+    },
+    {
+      "filename": "苹果醋.png",
+      "image_path": "food_images/ab19a152-be45-4837-a607-31b7d24880ac.png",
+      "image_url": "/media/food_images/ab19a152-be45-4837-a607-31b7d24880ac.png"
+    }
+  ],
+  "recognition_results": [
+    {
+      "filename": "白切鸡.png",
+      "food_name": "白切鸡",
+      "sugar_content": "0.5~1.5g",
+      "recommendation_score": 7,
+      "recommendation_reason": "根据您的健康状况，建议适量食用该食物。"
+    },
+    {
+      "filename": "白灼虾.png",
+      "food_name": "白灼虾",
+      "sugar_content": "0.3~1g",
+      "recommendation_score": 7,
+      "recommendation_reason": "根据您的健康状况，建议适量食用该食物。"
+    },
+    {
+      "filename": "米饭.png",
+      "food_name": "米饭",
+      "sugar_content": "25~28g",
+      "recommendation_score": 7,
+      "recommendation_reason": "根据您的健康状况，建议适量食用该食物。"
+    },
+    {
+      "filename": "苹果醋.png",
+      "food_name": "未知食物",
+      "sugar_content": "5~15g",
+      "recommendation_score": 7,
+      "recommendation_reason": "根据您的健康状况，建议适量食用该食物。"
+    }
+  ],
+  "timestamp": "2026-02-01T15:27:27.068838"
+}

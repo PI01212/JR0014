@@ -1,0 +1,164 @@
+{
+  "blood_sugar": {
+    "register_result": {
+      "message": "血糖记录成功",
+      "blood_sugar": 8.5,
+      "record_time": "2026-02-01T07:57:02.316112Z",
+      "insulin_dose": 0.6,
+      "safety_tip": "单次胰岛素剂量不超过8U"
+    },
+    "records": [
+      {
+        "id": 4,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "blood_sugar": 8.5,
+        "insulin_dose": 0.6,
+        "record_time": "2026-02-01T07:57:02.316112Z",
+        "created_at": "2026-02-01T07:57:02.317176Z"
+      },
+      {
+        "id": 3,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "blood_sugar": 8.5,
+        "insulin_dose": 0.6,
+        "record_time": "2026-02-01T07:25:24.092461Z",
+        "created_at": "2026-02-01T07:25:24.093473Z"
+      },
+      {
+        "id": 2,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "blood_sugar": 8.5,
+        "insulin_dose": 0.6,
+        "record_time": "2026-02-01T07:20:43.716042Z",
+        "created_at": "2026-02-01T07:20:43.716042Z"
+      },
+      {
+        "id": 1,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "blood_sugar": 8.5,
+        "insulin_dose": 0.6,
+        "record_time": "2026-02-01T07:19:40.320168Z",
+        "created_at": "2026-02-01T07:19:40.320168Z"
+      }
+    ]
+  },
+  "health_record": {
+    "get_result": {
+      "id": 1,
+      "user": {
+        "id": 1,
+        "username": "testuser",
+        "email": ""
+      },
+      "name": "测试用户",
+      "gender": "男",
+      "height": 175.0,
+      "weight": 70.0,
+      "diabetes_type": "2型",
+      "diagnosis_date": null,
+      "fasting_blood_sugar_range": "4.4-7.0",
+      "postprandial_blood_sugar_range": "4.4-10.0",
+      "complications": null,
+      "created_at": "2026-02-01T07:19:38.676175Z",
+      "updated_at": "2026-02-01T07:25:24.122209Z"
+    },
+    "update_result": {
+      "message": "健康档案更新成功",
+      "record": {
+        "id": 1,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "name": "测试用户",
+        "gender": "男",
+        "height": 175.0,
+        "weight": 70.0,
+        "diabetes_type": "2型",
+        "diagnosis_date": null,
+        "fasting_blood_sugar_range": "4.4-7.0",
+        "postprandial_blood_sugar_range": "4.4-10.0",
+        "complications": null,
+        "created_at": "2026-02-01T07:19:38.676175Z",
+        "updated_at": "2026-02-01T07:57:02.347507Z"
+      }
+    }
+  },
+  "tasks": {
+    "create_result": {
+      "message": "任务创建成功",
+      "task": {
+        "id": 3,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "title": "测试任务",
+        "task_date": "2026-02-01",
+        "completed": false,
+        "created_at": "2026-02-01T07:57:02.358750Z",
+        "updated_at": "2026-02-01T07:57:02.358750Z"
+      }
+    },
+    "tasks": [
+      {
+        "id": 1,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "title": "测试任务",
+        "task_date": "2026-02-01",
+        "completed": false,
+        "created_at": "2026-02-01T07:20:43.758677Z",
+        "updated_at": "2026-02-01T07:20:43.758677Z"
+      },
+      {
+        "id": 2,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "title": "测试任务",
+        "task_date": "2026-02-01",
+        "completed": false,
+        "created_at": "2026-02-01T07:25:24.133440Z",
+        "updated_at": "2026-02-01T07:25:24.133440Z"
+      },
+      {
+        "id": 3,
+        "user": {
+          "id": 1,
+          "username": "testuser",
+          "email": ""
+        },
+        "title": "测试任务",
+        "task_date": "2026-02-01",
+        "completed": false,
+        "created_at": "2026-02-01T07:57:02.358750Z",
+        "updated_at": "2026-02-01T07:57:02.358750Z"
+      }
+    ]
+  },
+  "timestamp": "2026-02-01T15:57:02.485734"
+}
